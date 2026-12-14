@@ -237,16 +237,33 @@ const observer = new IntersectionObserver((entries) => {
 
 document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
 
-// ===== أسماء المبرمجين - مستقل =====
-function openTeamModal(){
-  document.getElementById('teamModal').classList.add('show');
+// ===== 3 - JavaScript من جديد =====
+let progIsArabic = true;
+
+function progOpenTeam(){
+  document.getElementById('progTeamModal').classList.add('show');
   document.body.style.overflow = 'hidden';
 }
-function closeTeamModal(){
-  document.getElementById('teamModal').classList.remove('show');
+function progCloseTeam(){
+  document.getElementById('progTeamModal').classList.remove('show');
   document.body.style.overflow = '';
 }
-// إغلاق بزر Esc
 document.addEventListener('keydown', function(e){
-  if(e.key === 'Escape') closeTeamModal();
+  if(e.key === 'Escape') progCloseTeam();
 });
+
+// بيخلي الأسامي تتبدل مع زرار اللغة القديم بتاعك
+let progOldDir = document.documentElement.dir;
+setInterval(function(){
+  let nowDir = document.documentElement.dir;
+  if(nowDir !== progOldDir){
+    progOldDir = nowDir;
+    progIsArabic = nowDir === 'rtl';
+    document.querySelectorAll('#progTeamModal [data-ar]').forEach(function(el){
+      el.textContent = progIsArabic ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+    });
+  }
+}, 300);
+
+// الخلفية بتتقلب لوحدها مع زرار نهار / ليل القديم
+// عشان الـ CSS مربوط بـ data-theme، فمش محتاج كود زيادة هنا
