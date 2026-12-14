@@ -236,3 +236,17 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 
 document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+
+// ===== أسماء المبرمجين - مستقل =====
+function openTeamModal(){
+  document.getElementById('teamModal').classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+function closeTeamModal(){
+  document.getElementById('teamModal').classList.remove('show');
+  document.body.style.overflow = '';
+}
+// إغلاق بزر Esc
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') closeTeamModal();
+});

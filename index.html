@@ -267,7 +267,71 @@
 
   <div class="progress-bar" id="progressBar"></div>
   <script src="script.js"></script>
-    
+<!-- ===== قسم أسماء المبرمجين - مستقل ===== -->
+<div class="team-center-btn">
+  <button class="team-open-btn" onclick="openTeamModal()" data-ar="أسماء المبرمجين" data-en="Programmers Names">أسماء المبرمجين</button>
+</div>
+
+<div id="teamModal" class="team-modal" onclick="if(event.target===this) closeTeamModal()">
+  <div class="team-modal-box">
+    <button class="team-close-btn" onclick="closeTeamModal()">✕</button>
+    <div class="team-head">
+      <h3 data-ar="أسماء المبرمجين" data-en="Programmers Names">أسماء المبرمجين</h3>
+      <p data-ar="فريق تطوير نظام مقاول" data-en="Muqawel Development Team">فريق تطوير نظام مقاول</p>
+    </div>
+
+    <div class="team-list">
+      <!-- 1 - القائد -->
+      <div class="team-card team-leader">
+        <div class="team-avatar">أ</div>
+        <div class="team-info">
+          <b data-ar="أحمد محمد معوض" data-en="Ahmed Mohamed Moawad">أحمد محمد معوض</b>
+          <span data-ar="قائد فريق التطوير" data-en="Development Team Leader">قائد فريق التطوير</span>
+        </div>
+        <span class="team-badge" data-ar="👑 القائد" data-en="👑 Leader">👑 القائد</span>
+      </div>
+
+      <!-- 2 -->
+      <div class="team-card">
+        <div class="team-avatar">ع</div>
+        <div class="team-info">
+          <b data-ar="عبد الرحمن طاهر صدقي" data-en="Abdelrahman Taher Sedky">عبد الرحمن طاهر صدقي</b>
+          <span data-ar="مبرمج" data-en="Programmer">مبرمج</span>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="team-card">
+        <div class="team-avatar">ع</div>
+        <div class="team-info">
+          <b data-ar="عبد الرحمن حازم جمال" data-en="Abdelrahman Hazem Gamal">عبد الرحمن حازم جمال</b>
+          <span data-ar="مبرمج" data-en="Programmer">مبرمج</span>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="team-card">
+        <div class="team-avatar">ع</div>
+        <div class="team-info">
+          <b data-ar="عبد الرحمن إبراهيم محمد" data-en="Abdelrahman Ibrahim Mohamed">عبد الرحمن إبراهيم محمد</b>
+          <span data-ar="مبرمج" data-en="Programmer">مبرمج</span>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="team-card">
+        <div class="team-avatar">م</div>
+        <div class="team-info">
+          <b data-ar="مازن محمد عبد العظيم" data-en="Mazen Mohamed Abdelazim">مازن محمد عبد العظيم</b>
+          <span data-ar="مبرمج" data-en="Programmer">مبرمج</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="team-footer">© 2026 MUQAWEL - جميع الحقوق محفوظة</p>
+  </div>
+</div>
+<!-- ===== نهاية قسم أسماء المبرمجين ===== -->
 
 </body>
 </html>
